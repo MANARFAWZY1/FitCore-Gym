@@ -1,0 +1,619 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+
+
+}
+
+.clr {
+    clear: both;
+}
+
+/* #secOne {
+     background-color: blueviolet; 
+    height: 100vh;
+
+} */
+
+#secOne .container .content {
+    float: left;
+    width: 55%;
+    padding-left: 5%;
+}
+
+#secOne .container img {
+    float: right;
+    width: 35%;
+    margin-right: 90px;
+    border-radius: 10%;
+    margin-top: 90px;
+}
+
+#secOne .container {
+    padding-top: 70px;
+
+}
+
+#secOne h1 {
+    font-size: 60px;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-weight: 700;
+    color: oklch(0.21 0.034 264.665);
+    padding-bottom: 0%;
+}
+
+#secOne p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 20px;
+    color:
+        oklch(0.446 0.03 256.802);
+
+
+}
+
+#secOne button {
+    height: 65px;
+    padding: 20px 30px;
+    border-radius: 15px;
+    border: none;
+}
+
+#secOne .content .b1 {
+    margin-right: 2%;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 18px;
+    color: white;
+    background-color: #000000;
+
+}
+
+#secOne .content .b2 {
+    margin-right: 2%;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 18px;
+    border: 2px solid grey;
+
+}
+
+
+/* section Two */
+/* #secTwo {
+     background-color:grey; 
+    height: 150vh;
+} */
+
+#secTwo .head {
+    text-align: center;
+}
+
+
+
+#secTwo .head h2 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 36px;
+}
+
+#secTwo .head p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 20px;
+    color: oklch(0.446 0.03 256.802);
+}
+
+#secTwo .item {
+    width: 33.333%;
+    padding: 0 10px;
+    float: left;
+}
+
+#secTwo .content {
+    margin: 0 5px;
+}
+
+#secTwo .bott {
+    background-color: black;
+    width: 70px;
+    height: 70px;
+    border-radius: 25%;
+    padding: 18px 17px;
+    margin: auto;
+
+}
+
+#secTwo .bc {
+    background-color: #155DFC;
+}
+
+#secTwo .bc2 {
+    background-color: #009966;
+}
+
+#secTwo .bc3 {
+    background-color: #9810FA;
+}
+
+
+
+#secTwo .item .inner {
+
+    background-color: rgb(148, 122, 172);
+    text-align: center;
+    border-radius: 10%;
+    height: 300px;
+    padding: 50px 30px;
+}
+
+#secTwo .item .inner h3 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
+    ;
+    font-size: 20px;
+}
+
+#secTwo .item .inner p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 14px;
+    color: oklch(0.373 0.034 259.733);
+}
+
+#secTwo .item .sec1 {
+    background-color: #DBEAFE;
+    border: 2px solid #b6cdec;
+}
+
+#secTwo .item .sec2 {
+    background-color: #D0FAE5;
+    border: 2px solid #b8ebd1;
+
+}
+
+#secTwo .item .sec3 {
+    background-color: #F3E8FF;
+    border: 2px solid #cfb7e9;
+
+}
+
+
+#secTwo .bott .c1 {
+
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 35%;
+
+
+}
+
+#secTwo .bott .c2 {
+
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+
+
+}
+
+#secTwo .bott .c3 {
+
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 20%;
+
+
+}
+
+#secTwo .part img {
+    float: left;
+    width: 40%;
+    margin-right: 20px;
+    border-radius: 10%;
+    margin-top: 150px;
+    margin-right: 50px;
+}
+
+#secTwo .part .content {
+    width: 46%;
+    float: right;
+    margin-top: 100px;
+    margin-left: 8px;
+    padding-left: 20px;
+}
+
+#secTwo .part .content .line {
+    border-left: 5px solid black;
+    padding-left: 20px;
+
+}
+
+#secTwo .part .content h2 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 30px;
+}
+
+#secTwo .part .content .line h3 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-weight: 600;
+    font-size: 20px;
+}
+
+#secTwo .part .content .line p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px;
+    color:
+        oklch(0.446 0.03 256.802);
+}
+
+
+
+
+
+/* section three */
+
+
+
+#secThree .title {
+    text-align: center;
+}
+
+#secThree .title h2 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 36px;
+}
+
+#secThree .title p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 20px;
+    color: oklch(0.446 0.03 256.802);
+}
+
+#secTwo .bott .c1 {
+
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 35%;
+
+
+}
+
+#secTwo .bott .c2 {
+
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+#secTwo .bott .c3 {
+
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 20%;
+
+
+}
+
+#secTwo .bc {
+    background-color: #155DFC;
+}
+
+#secTwo .bc2 {
+    background-color: #009966;
+}
+
+#secTwo .bc3 {
+    background-color: #9810FA;
+}
+
+#secThree .item {
+    width: 33.333%;
+    padding: 0 10px;
+    float: left;
+}
+
+
+#secThree .item .inner {
+    background-color: rgb(148, 122, 172);
+    border-radius: 10%;
+    height: 300px;
+    padding: 50px 40px;
+}
+
+#secThree .bott img {
+    width: 25%;
+    height: 25%;
+    border-radius: 50%;
+    float: left;
+}
+
+#secThree .bott .c1 h2 {
+    line-height: 0.5;
+    padding: 5px 5px;
+}
+
+/* #secThree .bott img {
+    width: 25%;
+    height: 25%;
+    border-radius: 50%;
+    float: left;
+}  */
+#secThree .bott .c1 {
+    text-align: start;
+    line-height: 0.5;
+    padding: 5px 5px;
+}
+
+#secThree .bott .c2 {
+    text-align: start;
+    line-height: 0.5;
+    padding: 5px 5px;
+}
+
+/* #secThree .bott img {
+    width: 25%;
+    height: 25%;
+    border-radius: 50%;
+    padding-left: 5px;
+    float: left;
+} */
+#secThree .bott .c3 {
+    text-align: start;
+    line-height: 0.5;
+    padding: 5px 5px;
+}
+
+#secThree .item .sec1 {
+    background-color: #eaf1fa;
+    border: 2px solid #b6cdec;
+}
+
+#secThree .item .sec2 {
+    background-color: #ebf6f0;
+    border: 2px solid #b8ebd1;
+}
+
+#secThree .item .sec3 {
+    background-color: #efe8f7;
+    border: 2px solid #cfb7e9;
+}
+
+#secThree .bott h3 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 18px;
+}
+
+#secThree .inner p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px;
+    color: oklch(0.446 0.03 256.802);
+}
+
+#secThree .container .inner .dis {
+    margin-left: 10px;
+
+}
+
+#secThree .container .num {
+    background-color: #F1F5F9;
+    border: 1px solid #dde9f5;
+    border-radius: 20px;
+}
+
+#secThree .container .num .item {
+    width: 25%;
+    height: 200px;
+    padding: 10px 60px;
+}
+
+#secThree .container .num .item h3 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 36px;
+}
+
+#secThree .container .num .item p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px;
+    color: oklch(0.446 0.03 256.802);
+    width: 80px;
+}
+
+/* section four */
+#secFour .title {
+    text-align: center;
+}
+
+#secFour .title h2 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 36px;
+}
+
+#secFour .title p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 20px;
+    color: oklch(0.446 0.03 256.802);
+}
+
+#secFour .ipt1 {
+    width: 50%;
+    float: left;
+    padding-right: 10px;
+}
+
+#secFour .ipt2 {
+    width: 50%;
+    float: left;
+    padding-left: 10px;
+}
+
+#secFour .form input {
+    width: 100%;
+    border: 0.1px solid black;
+    border-radius: 8px;
+    padding: 25px 10px;
+    margin: 20px 0;
+}
+
+#secFour .form {
+    background-color: #F9FAFB;
+    margin: 0 300px;
+    border-radius: 25px;
+
+}
+
+
+
+#secFour .form label {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 18px;
+    color:
+        oklch(0.373 0.034 259.733);
+    font-weight: 500;
+}
+
+#secFour .form button {
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 20px;
+    padding: 21px 10px;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+#secFour input::placeholder {
+    color: 
+ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px; 
+}
+#secFour .form select{
+    width: 100%;
+    border: 0.1px solid black;
+    border-radius: 8px;
+    padding: 21px 10px;
+    margin: 20px 0;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoj";
+    font-size: 18px;
+}
+#secFour #go{
+    height: 100px;
+}
+#secFour p{
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size:14px ;
+    color:oklch(0.446 0.03 256.802);
+    text-align: center;
+}
+
+
+/* end */
+
+#footer {
+    background-color: #07122B;
+    padding: 70px 0;
+}
+
+#footer .div1 {
+    float: left;
+    width: 45%;
+}
+
+#footer .div2 {
+    float: left;
+    width: 20%;
+}
+
+#footer .div3 {
+    float: left;
+    width: 35%;
+}
+
+#footer .div1 h3 {
+    color: white;
+    font-size: 32px;
+    font-family: sans-serif;
+}
+
+#footer .div2 h3 {
+    color: white;
+    font-size: 28px;
+    font-family: sans-serif;
+}
+
+#footer .div3 h3 {
+    color: white;
+    font-size: 28px;
+    font-family: sans-serif;
+}
+
+#footer .div3 h4 {
+    color: white;
+    font-size: 18px;
+    font-family: sans-serif;
+    margin-bottom: 5px;
+}
+
+#footer .div1 p {
+    color: #9CA3AF;
+    line-height: 1.8;
+    font-size: 17px;
+    font-family: sans-serif;
+    width: 90%;
+}
+
+#footer .div3 p {
+    color: #9CA3AF;
+    line-height: 1.8;
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+#footer .social {
+    margin-top: 25px;
+}
+
+#footer .social .link {
+    float: left;
+    margin-right: 20px;
+}
+
+#footer .social .link a {
+    color: #9CA3AF;
+    text-decoration: none;
+    font-size: 17px;
+    font-family: sans-serif;
+}
+
+#footer .div2 .item {
+    margin-bottom: 20px;
+}
+
+#footer .div2 .item a {
+    color: #9CA3AF;
+    text-decoration: none;
+    font-size: 17px;
+    font-family: sans-serif;
+}
+
+#footer .disc {
+    margin-bottom: 20px;
+}
+
+#footer hr {
+    border: 1px solid #1F2937;
+}
+
+#footer .last {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#footer .last p {
+    color: #6B7280;
+    font-size: 15px;
+    font-family: sans-serif;
+}
